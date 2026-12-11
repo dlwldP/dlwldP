@@ -12,7 +12,7 @@ I build backend services and the infrastructure they run on, from API design to 
 - **Infrastructure** — Building and operating container and virtualization environments with Kubernetes, Harbor, VMware, VDI, and Linux
 - **Focus** — Backend development and cloud infrastructure
 
-[Portfolio](https://dlwldp.github.io) · [Blog](https://velog.io/@jiye_1124/posts) · [Email](mailto:jiye7961@gmail.com)
+[Portfolio (EN)](https://dlwldp.github.io/en/) · [Portfolio (KO)](https://dlwldp.github.io) · [Blog](https://velog.io/@jiye_1124/posts) · [Email](mailto:jiye7961@gmail.com)
 
 <br/>
 
@@ -95,5 +95,5 @@ I build backend services and the infrastructure they run on, from API design to 
 ## 📬 Contact
 
 - **Email** — jiye7961@gmail.com
-- **Portfolio** — https://dlwldp.github.io
+- **Portfolio** — English: https://dlwldp.github.io/en/ · Korean: https://dlwldp.github.io
 - **Blog** — https://velog.io/@jiye_1124/posts
